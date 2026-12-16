@@ -1,5 +1,5 @@
 {
-  "update_time": "2026-12-16 10:30:12",
+  "update_time": "2026-12-16 10:37:15",
   "source": "腾讯指数行情",
   "warning": "市场广度、涨跌停家数暂缺；指数和成交额来自腾讯行情兜底。",
   "data": {
@@ -9,42 +9,42 @@
         {
           "name": "上证指数",
           "code": "000001",
-          "pct_chg": -0.36
+          "pct_chg": -0.21
         },
         {
           "name": "深证成指",
           "code": "399001",
-          "pct_chg": -0.48
+          "pct_chg": -0.32
         },
         {
           "name": "创业板指",
           "code": "399006",
-          "pct_chg": -0.31
+          "pct_chg": -0.13
         },
         {
           "name": "科创50",
           "code": "000688",
-          "pct_chg": 0.04
+          "pct_chg": 0.08
         },
         {
           "name": "沪深300",
           "code": "000300",
-          "pct_chg": -0.25
+          "pct_chg": -0.12
         },
         {
           "name": "中证1000",
           "code": "000852",
-          "pct_chg": -0.88
+          "pct_chg": -0.72
         }
       ]
     },
-    "amount_yi": 5829.04,
-    "amount_5d_avg_yi": 5829.04,
-    "amount_20d_avg_yi": 5829.04,
+    "amount_yi": 6121.58,
+    "amount_5d_avg_yi": 6121.58,
+    "amount_20d_avg_yi": 6121.58,
     "up_count": 0,
     "down_count": 0,
     "limit_up_count": 0,
     "limit_down_count": 0,
-    "index_avg_pct": -0.3733333333333333
+    "index_avg_pct": -0.23666666666666666
   }
 }
